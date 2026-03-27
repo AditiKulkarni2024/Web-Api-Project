@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+.vs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# Visual Studio
+.vscode/
